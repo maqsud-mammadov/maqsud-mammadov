@@ -11,14 +11,23 @@ Naxçıvan Dövlət Universitetinin "Fiziki tərbiyə və çağırışaqədərki
 
 ## Sertifikatlar
 
+<p>
+  <a href="https://www.credly.com/badges/e31c5d85-0bdd-4a5f-b6bd-8fbdbc140de7/public_url"><img src="https://images.credly.com/images/242902b5-f527-42ad-865e-977c9e1b5b58/linkedin_thumb_image.png" width="110" alt="Cisco Ethical Hacker"></a>
+  <a href="https://www.credly.com/badges/c5f87403-5e37-46bb-a8ea-4d006909a4d1/public_url"><img src="https://images.credly.com/images/0dc7965b-8507-4312-9c12-1add6c50fa49/blob" width="110" alt="Fortinet NSE 1 Certified in Cybersecurity"></a>
+  <a href="https://www.credly.com/badges/84596568-2db4-41ac-a84b-4f735180c2d9/public_url"><img src="https://images.credly.com/images/86f2702d-4c21-4d3a-af71-f581a9e62e12/blob" width="110" alt="Fortinet Cybersecurity and Cloud Fundamentals"></a>
+  <a href="https://www.credly.com/badges/89b54d07-a3c5-4aef-b5ab-2055f4ebaacf/public_url"><img src="https://images.credly.com/images/50b96632-6cbb-40b7-ac0e-b83f49ff7f94/image.png" width="110" alt="IBM Cybersecurity Fundamentals"></a>
+  <a href="https://www.credly.com/badges/f3504997-a0da-461c-bc17-f32cacbd267f/public_url"><img src="https://images.credly.com/images/0462da0b-41f3-4542-b312-b2fc69869129/Getting_20Started_20With_20CybersecurityBadge.png" width="110" alt="IBM Getting Started with Cybersecurity"></a>
+</p>
+
 - **Cisco - Ethical Hacker** ([Credly-də yoxla](https://www.credly.com/badges/e31c5d85-0bdd-4a5f-b6bd-8fbdbc140de7/public_url))
-- **Fortinet NSE 1 - Cybersecurity and Cloud Fundamentals** ([Sertifikata bax](fortinet-cybersecurity-cloud-fundamentals.pdf))
+- **Fortinet NSE 1 Certified in Cybersecurity** - 2028-ci ilə qədər etibarlı ([Credly-də yoxla](https://www.credly.com/badges/c5f87403-5e37-46bb-a8ea-4d006909a4d1/public_url))
+- **Fortinet - Cybersecurity and Cloud Fundamentals 1.0** ([Credly-də yoxla](https://www.credly.com/badges/84596568-2db4-41ac-a84b-4f735180c2d9/public_url) | [Sertifikata bax](fortinet-cybersecurity-cloud-fundamentals.pdf))
 - **IBM SkillsBuild - Cybersecurity Fundamentals** ([Credly-də yoxla](https://www.credly.com/badges/89b54d07-a3c5-4aef-b5ab-2055f4ebaacf/public_url) | [Sertifikata bax](IBMDesign20261211-21-jjoiw9.pdf))
+- **IBM SkillsBuild - Getting Started with Cybersecurity** ([Credly-də yoxla](https://www.credly.com/badges/f3504997-a0da-461c-bc17-f32cacbd267f/public_url))
 - Kompüter biliklərinə dair sertifikat: Microsoft Word, Excel, PowerPoint, İnternet və Windows 11
 - Musiqi təhsili: Tar ixtisası üzrə şəhadətnamə
 
 [![Cisco Ethical Hacker sertifikatı](cisco-ethical-hacker.jpeg)](https://www.credly.com/badges/e31c5d85-0bdd-4a5f-b6bd-8fbdbc140de7/public_url)
-[![IBM Cybersecurity Fundamentals badge](cybersecurity-fundamentals.png)](https://www.credly.com/badges/89b54d07-a3c5-4aef-b5ab-2055f4ebaacf/public_url)
 
 ## Bacarıqlar
 
