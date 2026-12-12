@@ -17,6 +17,7 @@ Naxçıvan Dövlət Universitetinin "Fiziki tərbiyə və çağırışaqədərki
   <a href="https://www.credly.com/badges/84596568-2db4-41ac-a84b-4f735180c2d9/public_url"><img src="https://images.credly.com/images/86f2702d-4c21-4d3a-af71-f581a9e62e12/blob" width="110" alt="Fortinet Cybersecurity and Cloud Fundamentals"></a>
   <a href="https://www.credly.com/badges/89b54d07-a3c5-4aef-b5ab-2055f4ebaacf/public_url"><img src="https://images.credly.com/images/50b96632-6cbb-40b7-ac0e-b83f49ff7f94/image.png" width="110" alt="IBM Cybersecurity Fundamentals"></a>
   <a href="https://www.credly.com/badges/f3504997-a0da-461c-bc17-f32cacbd267f/public_url"><img src="https://images.credly.com/size/340x340/images/0462da0b-41f3-4542-b312-b2fc69869129/Getting_20Started_20With_20CybersecurityBadge.png" width="110" alt="IBM Getting Started with Cybersecurity"></a>
+  <a href="https://www.credly.com/badges/1c7a952d-5c72-4e02-8825-629a2fa2cd91/public_url"><img src="https://images.credly.com/size/340x340/images/7fa13168-67e0-4b30-bb64-e9ae5fcd2204/AdvancedBadgeEmblem_VulnerabilityAssessmentAndPenetrationTesting.png" width="110" alt="IBM Vulnerability Assessment and Penetration Testing"></a>
 </p>
 
 - **Cisco - Ethical Hacker** ([Credly-də yoxla](https://www.credly.com/badges/e31c5d85-0bdd-4a5f-b6bd-8fbdbc140de7/public_url))
@@ -24,6 +25,7 @@ Naxçıvan Dövlət Universitetinin "Fiziki tərbiyə və çağırışaqədərki
 - **Fortinet - Cybersecurity and Cloud Fundamentals 1.0** ([Credly-də yoxla](https://www.credly.com/badges/84596568-2db4-41ac-a84b-4f735180c2d9/public_url) | [Sertifikata bax](fortinet-cybersecurity-cloud-fundamentals.pdf))
 - **IBM SkillsBuild - Cybersecurity Fundamentals** ([Credly-də yoxla](https://www.credly.com/badges/89b54d07-a3c5-4aef-b5ab-2055f4ebaacf/public_url) | [Sertifikata bax](IBMDesign20261211-21-jjoiw9.pdf))
 - **IBM SkillsBuild - Getting Started with Cybersecurity** ([Credly-də yoxla](https://www.credly.com/badges/f3504997-a0da-461c-bc17-f32cacbd267f/public_url))
+- **IBM SkillsBuild - Vulnerability Assessment and Penetration Testing** ([Credly-də yoxla](https://www.credly.com/badges/1c7a952d-5c72-4e02-8825-629a2fa2cd91/public_url))
 - Kompüter biliklərinə dair sertifikat: Microsoft Word, Excel, PowerPoint, İnternet və Windows 11
 - Musiqi təhsili: Tar ixtisası üzrə şəhadətnamə
 
