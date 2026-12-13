@@ -39,7 +39,7 @@ Naxçıvan Dövlət Universitetinin "Fiziki tərbiyə və çağırışaqədərki
 - **IBM SkillsBuild - Cloud Security** ([Credly-də yoxla](https://www.credly.com/badges/652a2368-c0fd-404d-9a3d-0ca0efad124a/public_url))
 - **IBM SkillsBuild - Security Operations and Management** ([Credly-də yoxla](https://www.credly.com/badges/62836cbc-e124-47f1-83ca-0ef2e49c08fb/public_url))
 - **IBM SkillsBuild - Incident Response and Systems Forensics** ([Credly-də yoxla](https://www.credly.com/badges/51c604b2-1685-4160-b1cc-bbc27b15d88f/public_url))
-- **IBM SkillsBuild Cybersecurity Certificate** ([Credly-də yoxla](https://www.credly.com/badges/35776e1d-8fb3-4f15-957e-84a3c1efa224/public_url) | [Sertifikata bax](ibm-skillsbuild-cybersecurity-certificate.pdf))
+- **IBM SkillsBuild Cybersecurity Certificate** ([Credly-də yoxla](https://www.credly.com/badges/35776e1d-8fb3-4f15-957e-84a3c1efa224/public_url) | [Sertifikata bax](IBMDesign20261213-21-1aujuf.pdf))
 - Kompüter biliklərinə dair sertifikat: Microsoft Word, Excel, PowerPoint, İnternet və Windows 11
 - Musiqi təhsili: Tar ixtisası üzrə şəhadətnamə
 
