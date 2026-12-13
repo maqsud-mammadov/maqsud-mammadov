@@ -22,6 +22,9 @@ Naxçıvan Dövlət Universitetinin "Fiziki tərbiyə və çağırışaqədərki
   <a href="https://www.credly.com/badges/9e2a7d55-50ec-419e-81cb-044c608ef598/public_url"><img src="https://images.credly.com/size/340x340/images/2fdda845-70ac-493d-9f37-533773d63be0/image.png" width="110" alt="IBM Vulnerability Management"></a>
   <a href="https://www.credly.com/badges/c924342e-4e26-4a4b-81d1-d911080b5b97/public_url"><img src="https://images.credly.com/size/340x340/images/82e061d5-ce91-403d-8078-f213fd03ac62/image.png" width="110" alt="IBM System and Network Security"></a>
   <a href="https://www.credly.com/badges/652a2368-c0fd-404d-9a3d-0ca0efad124a/public_url"><img src="https://images.credly.com/size/340x340/images/8ea090d1-d6da-43f3-8ce2-940ab5345f22/image.png" width="110" alt="IBM Cloud Security"></a>
+  <a href="https://www.credly.com/badges/62836cbc-e124-47f1-83ca-0ef2e49c08fb/public_url"><img src="https://images.credly.com/size/340x340/images/571003e2-ef76-460e-be64-60029c3c7cbc/image.png" width="110" alt="IBM Security Operations and Management"></a>
+  <a href="https://www.credly.com/badges/51c604b2-1685-4160-b1cc-bbc27b15d88f/public_url"><img src="https://images.credly.com/size/340x340/images/7ff0d7c3-7a73-4eb2-b364-19c20a94eb47/image.png" width="110" alt="IBM Incident Response and Systems Forensics"></a>
+  <a href="https://www.credly.com/badges/35776e1d-8fb3-4f15-957e-84a3c1efa224/public_url"><img src="https://images.credly.com/size/340x340/images/c1ed7bae-5661-4522-8a03-a5064895952d/image.png" width="110" alt="IBM SkillsBuild Cybersecurity Certificate"></a>
 </p>
 
 - **Cisco - Ethical Hacker** ([Credly-də yoxla](https://www.credly.com/badges/e31c5d85-0bdd-4a5f-b6bd-8fbdbc140de7/public_url))
@@ -34,6 +37,9 @@ Naxçıvan Dövlət Universitetinin "Fiziki tərbiyə və çağırışaqədərki
 - **IBM SkillsBuild - Vulnerability Management** ([Credly-də yoxla](https://www.credly.com/badges/9e2a7d55-50ec-419e-81cb-044c608ef598/public_url))
 - **IBM SkillsBuild - System and Network Security** ([Credly-də yoxla](https://www.credly.com/badges/c924342e-4e26-4a4b-81d1-d911080b5b97/public_url))
 - **IBM SkillsBuild - Cloud Security** ([Credly-də yoxla](https://www.credly.com/badges/652a2368-c0fd-404d-9a3d-0ca0efad124a/public_url))
+- **IBM SkillsBuild - Security Operations and Management** ([Credly-də yoxla](https://www.credly.com/badges/62836cbc-e124-47f1-83ca-0ef2e49c08fb/public_url))
+- **IBM SkillsBuild - Incident Response and Systems Forensics** ([Credly-də yoxla](https://www.credly.com/badges/51c604b2-1685-4160-b1cc-bbc27b15d88f/public_url))
+- **IBM SkillsBuild Cybersecurity Certificate** ([Credly-də yoxla](https://www.credly.com/badges/35776e1d-8fb3-4f15-957e-84a3c1efa224/public_url) | [Sertifikata bax](ibm-skillsbuild-cybersecurity-certificate.pdf))
 - Kompüter biliklərinə dair sertifikat: Microsoft Word, Excel, PowerPoint, İnternet və Windows 11
 - Musiqi təhsili: Tar ixtisası üzrə şəhadətnamə
 
