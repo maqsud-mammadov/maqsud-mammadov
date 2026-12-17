@@ -6,7 +6,6 @@ Naxçıvan Dövlət Universitetinin "Fiziki tərbiyə və çağırışaqədərki
 
 - Hack The Box: **DARKINJEKTOR** - Elite Hacker, Master rütbəsi, Level 71
 - Bir çox Linux və Windows maşınını, CTF tapşırıqlarını həll etmişəm
-- DFIR (rəqəmsal kriminalistika) üzrə Sherlock tapşırıqları üzərində işləyirəm
 - Profil: [app.hackthebox.com/users/3344136](https://app.hackthebox.com/users/3344136)
 
 ## Sertifikatlar
