@@ -10,6 +10,8 @@ Naxçıvan Dövlət Universitetinin "Fiziki tərbiyə və çağırışaqədərki
 
 ## Sertifikatlar
 
+AstralGuard Cyber Academy - Cybersecurity Foundations (18 dekabr 2026): [Sertifikatı yoxla](https://campus.astralguard.online/mod/customcert/verify_certificate.php?code=tt0w4zFzqn&qrcode=1)
+
 <p>
   <a href="https://www.credly.com/badges/e31c5d85-0bdd-4a5f-b6bd-8fbdbc140de7/public_url"><img src="https://images.credly.com/size/340x340/images/242902b5-f527-42ad-865e-977c9e1b5b58/image.png" width="110" alt="Cisco Ethical Hacker"></a>
   <a href="https://www.credly.com/badges/c5f87403-5e37-46bb-a8ea-4d006909a4d1/public_url"><img src="https://images.credly.com/images/0dc7965b-8507-4312-9c12-1add6c50fa49/blob" width="110" alt="Fortinet NSE 1 Certified in Cybersecurity"></a>
