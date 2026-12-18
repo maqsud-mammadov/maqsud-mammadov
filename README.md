@@ -13,6 +13,7 @@ Naxçıvan Dövlət Universitetinin "Fiziki tərbiyə və çağırışaqədərki
 <p>
   <a href="https://campus.astralguard.online/mod/customcert/verify_certificate.php?code=tt0w4zFzqn&qrcode=1"><img src="astralguard-cybersecurity-foundations.png" height="110" alt="AstralGuard Cybersecurity Foundations"></a>
   <a href="https://www.myosint.training/certificates/g6xmfx2p6i"><img src="my-osint-training-introduction-to-osint.png" height="110" alt="My OSINT Training Introduction to OSINT"></a>
+  <a href="https://www.myosint.training/certificates/xhylcivbra"><img src="my-osint-training-using-osint-bookmarklets.png" height="110" alt="My OSINT Training Using OSINT Bookmarklets"></a>
   <a href="https://www.credly.com/badges/e31c5d85-0bdd-4a5f-b6bd-8fbdbc140de7/public_url"><img src="https://images.credly.com/size/340x340/images/242902b5-f527-42ad-865e-977c9e1b5b58/image.png" width="110" alt="Cisco Ethical Hacker"></a>
   <a href="https://www.credly.com/badges/c5f87403-5e37-46bb-a8ea-4d006909a4d1/public_url"><img src="https://images.credly.com/images/0dc7965b-8507-4312-9c12-1add6c50fa49/blob" width="110" alt="Fortinet NSE 1 Certified in Cybersecurity"></a>
   <a href="https://www.credly.com/badges/84596568-2db4-41ac-a84b-4f735180c2d9/public_url"><img src="https://images.credly.com/images/86f2702d-4c21-4d3a-af71-f581a9e62e12/blob" width="110" alt="Fortinet Cybersecurity and Cloud Fundamentals"></a>
